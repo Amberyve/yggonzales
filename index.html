@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Dr. Jane A. Scholar — Professor, Researcher, and Author. Academic portfolio featuring books, lecture notes, and software projects."/>
+  <meta property="og:title" content="Dr. Jane A. Scholar — Academic Portfolio"/>
+  <meta property="og:description" content="Professor, Researcher & Author. Books, lecture notes, and software projects."/>
+  <meta property="og:type" content="website"/>
+  <title>Dr. Jane A. Scholar — Academic Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#home" class="nav-logo">Dr. Jane A. Scholar</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#books">Books</a></li>
+      <li><a href="#lectures">Lectures</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about">About</a>
+    <a href="#books">Books</a>
+    <a href="#lectures">Lectures</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-left">
+      <div class="hero-eyebrow">Professor · Researcher · Author</div>
+      <h1 class="hero-name">Dr. Jane<br><em>A. Scholar</em></h1>
+      <p class="hero-title">Professor of [Your Field], [University Name]</p>
+      <p class="hero-bio-short">
+        Dedicated to advancing the frontiers of [your discipline] through rigorous inquiry,
+        collaborative research, and the mentorship of the next generation of scholars.
+      </p>
+      <div class="hero-cta">
+        <a href="#about" class="btn btn-primary">About Me</a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-portrait-frame">
+        <div class="hero-portrait-bg">
+          <!-- To add your photo: save it as assets/images/photo.jpg and uncomment below -->
+          <!-- <img src="assets/images/photo.jpg" alt="Dr. Jane A. Scholar"> -->
+          <div class="portrait-placeholder">
+            <div class="portrait-icon">
+              <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                <circle cx="18" cy="12" r="7" stroke="#4a4038" stroke-width="1.5"/>
+                <path d="M4 32c0-7.7 6.3-14 14-14s14 6.3 14 14" stroke="#4a4038" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="portrait-label">Your Photo Here</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num">24</div>
+          <div class="stat-label">Publications</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">5</div>
+          <div class="stat-label">Books</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">18</div>
+          <div class="stat-label">Years Teaching</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-header fade-up">
+        <span class="section-num">01</span>
+        <h2 class="section-title">About <em>Me</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text fade-up">
+          <p>I am a professor specializing in [your field] at [University Name], where I have taught and conducted research for over [X] years.</p>
+          <p>My research explores [describe your research area]. I am particularly interested in [specific topics], and my work has been published in leading journals including [Journal A], [Journal B], and [Journal C].</p>
+          <p>Before joining [University Name], I completed my doctoral training at [PhD Institution], followed by a postdoctoral fellowship at [Postdoc Institution].</p>
+          <p>Outside of research, I am committed to open education and regularly share lecture notes, datasets, and software tools freely with the broader academic community.</p>
+        </div>
+        <div class="about-aside fade-up">
+          <div class="aside-block">
+            <div class="aside-label">Position</div>
+            <div class="aside-value">Professor of [Field]<br>[University Name]</div>
+          </div>
+          <div class="aside-block">
+            <div class="aside-label">Education</div>
+            <div class="aside-value">
+              Ph.D., [Field] — [University], [Year]<br>
+              M.Sc., [Field] — [University], [Year]<br>
+              B.Sc., [Field] — [University], [Year]
+            </div>
+          </div>
+          <div class="aside-block">
+            <div class="aside-label">Research Interests</div>
+            <div class="aside-value">[Interest 1] · [Interest 2]<br>[Interest 3] · [Interest 4]</div>
+          </div>
+          <div class="aside-block">
+            <div class="aside-label">Office</div>
+            <div class="aside-value">Room [XXX], [Building]<br>[University Name]<br>[City, Country]</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKS -->
+  <section id="books">
+    <div class="section-inner">
+      <div class="section-header fade-up">
+        <span class="section-num">02</span>
+        <h2 class="section-title">Books &amp; <em>Publications</em></h2>
+      </div>
+      <div class="books-grid">
+        <div class="book-card fade-up">
+          <div class="book-cover">
+            <div class="book-spine"></div>
+            <div class="book-cover-inner">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" stroke="#1a1612" stroke-width="1.5"/><line x1="8" y1="11" x2="24" y2="11" stroke="#1a1612" stroke-width="1"/><line x1="8" y1="15" x2="24" y2="15" stroke="#1a1612" stroke-width="1"/><line x1="8" y1="19" x2="18" y2="19" stroke="#1a1612" stroke-width="1"/></svg>
+            </div>
+            <span class="book-year">2023</span>
+          </div>
+          <div class="book-info">
+            <div class="book-publisher">[Publisher Name]</div>
+            <div class="book-title">Title of Your First Book: A Comprehensive Study</div>
+            <div class="book-desc">A brief description of what this book is about and its contribution to the field.</div>
+          </div>
+        </div>
+        <div class="book-card fade-up">
+          <div class="book-cover">
+            <div class="book-spine"></div>
+            <div class="book-cover-inner">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" stroke="#1a1612" stroke-width="1.5"/><line x1="8" y1="11" x2="24" y2="11" stroke="#1a1612" stroke-width="1"/><line x1="8" y1="15" x2="24" y2="15" stroke="#1a1612" stroke-width="1"/><line x1="8" y1="19" x2="18" y2="19" stroke="#1a1612" stroke-width="1"/></svg>
+            </div>
+            <span class="book-year">2020</span>
+          </div>
+          <div class="book-info">
+            <div class="book-publisher">[Publisher Name]</div>
+            <div class="book-title">Second Book Title: Theory and Practice</div>
+            <div class="book-desc">A brief description of what this book is about and its contribution to the field.</div>
+          </div>
+        </div>
+        <div class="book-card fade-up">
+          <div class="book-cover">
+            <div class="book-spine"></div>
+            <div class="book-cover-inner">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" stroke="#1a1612" stroke-width="1.5"/><line x1="8" y1="11" x2="24" y2="11" stroke="#1a1612" stroke-width="1"/><line x1="8" y1="15" x2="24" y2="15" stroke="#1a1612" stroke-width="1"/><line x1="8" y1="19" x2="18" y2="19" stroke="#1a1612" stroke-width="1"/></svg>
+            </div>
+            <span class="book-year">2017</span>
+          </div>
+          <div class="book-info">
+            <div class="book-publisher">[Publisher Name]</div>
+            <div class="book-title">Third Book: Foundations and Frontiers</div>
+            <div class="book-desc">A brief description of what this book is about and its contribution to the field.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LECTURE NOTES -->
+  <section id="lectures">
+    <div class="section-inner">
+      <div class="section-header fade-up">
+        <span class="section-num">03</span>
+        <h2 class="section-title">Lecture <em>Notes</em></h2>
+      </div>
+      <div class="lectures-list fade-up">
+        <a href="#" class="lecture-row">
+          <div class="lecture-code">CS 101</div>
+          <div><div class="lecture-title">Introduction to [Your Field]</div><div class="lecture-meta">Undergraduate · Fall 2024 · 14 lectures</div></div>
+          <span class="lecture-badge new">New</span>
+        </a>
+        <a href="#" class="lecture-row">
+          <div class="lecture-code">CS 220</div>
+          <div><div class="lecture-title">Advanced Topics in [Specialization]</div><div class="lecture-meta">Graduate · Spring 2024 · 12 lectures</div></div>
+          <span class="lecture-badge">PDF</span>
+        </a>
+        <a href="#" class="lecture-row">
+          <div class="lecture-code">CS 310</div>
+          <div><div class="lecture-title">Research Methods and Academic Writing</div><div class="lecture-meta">Graduate · Fall 2023 · 10 lectures</div></div>
+          <span class="lecture-badge">PDF</span>
+        </a>
+        <a href="#" class="lecture-row">
+          <div class="lecture-code">CS 401</div>
+          <div><div class="lecture-title">Seminar: Current Problems in [Field]</div><div class="lecture-meta">Doctoral · Spring 2023 · 8 lectures</div></div>
+          <span class="lecture-badge">PDF</span>
+        </a>
+        <a href="#" class="lecture-row">
+          <div class="lecture-code">WS 01</div>
+          <div><div class="lecture-title">Summer Workshop: [Topic]</div><div class="lecture-meta">Open · 2022 · Slides + exercises</div></div>
+          <span class="lecture-badge">Slides</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOFTWARE PROJECTS -->
+  <section id="projects">
+    <div class="section-inner">
+      <div class="section-header fade-up">
+        <span class="section-num">04</span>
+        <h2 class="section-title">Software <em>Projects</em></h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card fade-up">
+          <div class="project-tag">Open Source · Python</div>
+          <div class="project-name">[Project Alpha]</div>
+          <div class="project-desc">A brief description of what this software does, the problem it solves, and who benefits from it.</div>
+          <div class="project-footer">
+            <div class="project-tech"><span class="tech-pill">Python</span><span class="tech-pill">NumPy</span><span class="tech-pill">Jupyter</span></div>
+            <a href="#" class="project-link">GitHub →</a>
+          </div>
+        </div>
+        <div class="project-card fade-up">
+          <div class="project-tag">Research Tool · R</div>
+          <div class="project-name">[Project Beta]</div>
+          <div class="project-desc">A brief description of what this software does and any publications or datasets associated with it.</div>
+          <div class="project-footer">
+            <div class="project-tech"><span class="tech-pill">R</span><span class="tech-pill">Shiny</span><span class="tech-pill">ggplot2</span></div>
+            <a href="#" class="project-link">CRAN →</a>
+          </div>
+        </div>
+        <div class="project-card fade-up">
+          <div class="project-tag">Web Application · JavaScript</div>
+          <div class="project-name">[Project Gamma]</div>
+          <div class="project-desc">A brief description of what this web tool does and how it is used in teaching or research.</div>
+          <div class="project-footer">
+            <div class="project-tech"><span class="tech-pill">React</span><span class="tech-pill">D3.js</span></div>
+            <a href="#" class="project-link">Live Demo →</a>
+          </div>
+        </div>
+        <div class="project-card fade-up">
+          <div class="project-tag">Dataset · Open Data</div>
+          <div class="project-name">[Dataset / Corpus Name]</div>
+          <div class="project-desc">A description of the dataset you are sharing — its size, scope, collection methodology, and license.</div>
+          <div class="project-footer">
+            <div class="project-tech"><span class="tech-pill">CSV</span><span class="tech-pill">CC BY 4.0</span></div>
+            <a href="#" class="project-link">Zenodo →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <div>
+        <div class="section-header fade-up">
+          <span class="section-num">05</span>
+          <h2 class="section-title">Get in <em>Touch</em></h2>
+        </div>
+        <p class="contact-intro fade-up">
+          I welcome correspondence from students, collaborators, journalists, and members of the public
+          with questions about my research or teaching.
+        </p>
+        <div class="contact-links fade-up">
+          <a href="mailto:scholar@university.edu" class="contact-link-row">
+            <div><div class="contact-link-label">Email</div><div class="contact-link-value">scholar@university.edu</div></div>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a href="#" class="contact-link-row">
+            <div><div class="contact-link-label">Google Scholar</div><div class="contact-link-value">View Publications</div></div>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a href="#" class="contact-link-row">
+            <div><div class="contact-link-label">GitHub</div><div class="contact-link-value">@yourhandle</div></div>
+            <span class="contact-arrow">→</span>
+          </a>
+          <a href="#" class="contact-link-row">
+            <div><div class="contact-link-label">ORCID</div><div class="contact-link-value">0000-0000-0000-0000</div></div>
+            <span class="contact-arrow">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="contact-form-area fade-up">
+        <!-- Sign up free at formspree.io, create a form, replace YOUR_FORM_ID below -->
+        <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="form-group">
+            <label class="form-label" for="name">Your Name</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Full name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address</label>
+            <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">Message</label>
+            <textarea id="message" name="message" class="form-textarea" placeholder="Your message…" required></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Message</button>
+          <p id="form-status" style="margin-top:1rem; font-family:'Crimson Pro',serif; font-size:0.95rem;"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span class="footer-copy">© 2025 Dr. Jane A. Scholar · All rights reserved</span>
+    <a href="#home" class="footer-back">↑ Back to top</a>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
